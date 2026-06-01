@@ -1,0 +1,1303 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Playbook de Sucesso do Cliente - G30 & Lions Car Club</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Space Grotesk & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        h1, h2, h3, .font-display {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1e293b;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #475569;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #f59e0b;
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen selection:bg-amber-500 selection:text-slate-950 transition-colors duration-300">
+
+    <!-- HEADER / NAVIGATION BAR -->
+    <header class="border-b border-slate-800 bg-slate-900/80 backdrop-blur sticky top-0 z-50 px-4 py-3 md:px-8">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
+            <!-- Brand / Logo -->
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-amber-500 to-amber-600 flex items-center justify-center shadow-lg shadow-amber-500/20">
+                    <span class="text-slate-950 font-black text-xl tracking-tighter">G30</span>
+                </div>
+                <div>
+                    <h1 class="text-lg font-bold leading-none tracking-tight flex items-center gap-1.5">
+                        Playbook de CS 
+                        <span class="text-xs font-semibold px-2 py-0.5 rounded bg-amber-500/10 text-amber-400 border border-amber-500/20">v2.0</span>
+                    </h1>
+                    <p class="text-xs text-slate-400">G30 Educação Automotiva & Lions Car Club</p>
+                </div>
+            </div>
+
+            <!-- View Modes & Action Buttons -->
+            <div class="flex items-center gap-2 flex-wrap">
+                <button id="btn-manual" onclick="switchMode('manual')" class="px-4 py-2 text-sm font-semibold rounded-xl flex items-center gap-2 transition bg-amber-500 text-slate-950 shadow-lg shadow-amber-500/15">
+                    <i data-lucide="book-open" class="w-4 h-4"></i> Manual Completo
+                </button>
+                <button id="btn-presentation" onclick="switchMode('presentation')" class="px-4 py-2 text-sm font-semibold rounded-xl flex items-center gap-2 transition bg-slate-800 text-slate-300 hover:bg-slate-700">
+                    <i data-lucide="presentation" class="w-4 h-4"></i> Modo Apresentação
+                </button>
+                <button onclick="openModal('modal-score')" class="px-4 py-2 text-sm font-semibold rounded-xl flex items-center gap-2 bg-slate-800/80 border border-slate-700 text-amber-400 hover:bg-slate-700/80 transition">
+                    <i data-lucide="heart-pulse" class="w-4 h-4 text-amber-500"></i> Health Score
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN INTERACTIVE WRAPPER -->
+    <main class="max-w-7xl mx-auto px-4 py-6 md:py-10 md:px-8">
+
+        <!-- ================= MODO MANUAL DIGITAL ================= -->
+        <div id="section-manual" class="space-y-8 block">
+            
+            <!-- Dashboard / Hero Banner -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 bg-gradient-to-br from-slate-900 to-slate-800 p-6 md:p-8 rounded-3xl border border-slate-800 relative overflow-hidden">
+                <div class="lg:col-span-2 space-y-4 z-10">
+                    <div class="inline-flex items-center gap-2 bg-amber-500/10 text-amber-400 border border-amber-500/20 px-3 py-1 rounded-full text-xs font-semibold">
+                        <i data-lucide="compass" class="w-3.5 h-3.5"></i> Guia Oficial do Navegador G30
+                    </div>
+                    <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight">O Sucesso do Cliente é a nossa Estrela Guia</h2>
+                    <p class="text-slate-300 text-sm md:text-base leading-relaxed">
+                        Cuidar proativamente da trilha dos clientes G30, sendo seu porta-voz e gerando a melhor experiência possível. Este manual interativo consolida nossos processos, pilares e regras inegociáveis.
+                    </p>
+                    <div class="flex gap-4 pt-2">
+                        <div class="bg-slate-950/60 p-3 rounded-xl border border-slate-800/80 text-center min-w-[100px]">
+                            <span class="block text-2xl font-bold text-amber-400">12</span>
+                            <span class="text-[10px] uppercase text-slate-400 font-bold">Consultorias</span>
+                        </div>
+                        <div class="bg-slate-950/60 p-3 rounded-xl border border-slate-800/80 text-center min-w-[100px]">
+                            <span class="block text-2xl font-bold text-amber-400">16</span>
+                            <span class="text-[10px] uppercase text-slate-400 font-bold">Atribuições</span>
+                        </div>
+                        <div class="bg-slate-950/60 p-3 rounded-xl border border-slate-800/80 text-center min-w-[100px]">
+                            <span class="block text-2xl font-bold text-amber-400">100%</span>
+                            <span class="text-[10px] uppercase text-slate-400 font-bold">Foco no Cliente</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Interactive Quick Finder -->
+                <div class="bg-slate-950/50 p-6 rounded-2xl border border-slate-800 flex flex-col justify-between gap-4">
+                    <div>
+                        <h3 class="font-bold text-amber-400 flex items-center gap-2 mb-2">
+                            <i data-lucide="zap" class="w-4 h-4"></i> Atalhos Rápidos
+                        </h3>
+                        <p class="text-xs text-slate-400">Encontre ferramentas importantes e links de Onboarding instantaneamente.</p>
+                    </div>
+                    <div class="space-y-2">
+                        <a href="https://www.canva.com/design/DAGAW-jRqds/s5Vhk64OVE2IKPkVsTORWq/edit" target="_blank" class="w-full text-xs text-left px-3 py-2.5 rounded-xl bg-slate-900 border border-slate-800 hover:border-amber-500/50 flex items-center justify-between text-slate-300 transition">
+                            <span>Onboarding Programa G30</span>
+                            <i data-lucide="external-link" class="w-3 h-3 text-amber-500"></i>
+                        </a>
+                        <a href="https://www.canva.com/design/DAGEBFp-Qz0/Z-rrnxt4oVF19Wc-ZyBjww/edit" target="_blank" class="w-full text-xs text-left px-3 py-2.5 rounded-xl bg-slate-900 border border-slate-800 hover:border-amber-500/50 flex items-center justify-between text-slate-300 transition">
+                            <span>Onboarding Lions Car Club</span>
+                            <i data-lucide="external-link" class="w-3 h-3 text-amber-500"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Layout with Sidebar and Content -->
+            <div class="grid grid-cols-1 lg:grid-cols-4 gap-8">
+                
+                <!-- Sidebar Nav (Sticky) -->
+                <aside class="lg:col-span-1 space-y-4 lg:sticky lg:top-24 h-fit">
+                    <div class="bg-slate-900 p-4 rounded-2xl border border-slate-800">
+                        <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3 px-2">Capítulos do Playbook</h3>
+                        <nav class="space-y-1">
+                            <a href="#intro" class="sidebar-link active flex items-center gap-2.5 px-3 py-2 text-sm rounded-lg hover:bg-slate-800 text-slate-300 transition">
+                                <i data-lucide="book-open" class="w-4 h-4 text-amber-500"></i> 1. Introdução & Papel
+                            </a>
+                            <a href="#pilares" class="sidebar-link flex items-center gap-2.5 px-3 py-2 text-sm rounded-lg hover:bg-slate-800 text-slate-300 transition">
+                                <i data-lucide="shield-check" class="w-4 h-4 text-amber-500"></i> 1.2 Pilares & Regras
+                            </a>
+                            <a href="#navigator" class="sidebar-link flex items-center gap-2.5 px-3 py-2 text-sm rounded-lg hover:bg-slate-800 text-slate-300 transition">
+                                <i data-lucide="user-cog" class="w-4 h-4 text-amber-500"></i> 1.3 Papel do Navegador
+                            </a>
+                            <a href="#onboarding" class="sidebar-link flex items-center gap-2.5 px-3 py-2 text-sm rounded-lg hover:bg-slate-800 text-slate-300 transition">
+                                <i data-lucide="rocket" class="w-4 h-4 text-amber-500"></i> 2. Processo de Onboarding
+                            </a>
+                            <a href="#entregas" class="sidebar-link flex items-center gap-2.5 px-3 py-2 text-sm rounded-lg hover:bg-slate-800 text-slate-300 transition">
+                                <i data-lucide="repeat" class="w-4 h-4 text-amber-500"></i> 3. Metodologia de Entregas
+                            </a>
+                            <a href="#kpis" class="sidebar-link flex items-center gap-2.5 px-3 py-2 text-sm rounded-lg hover:bg-slate-800 text-slate-300 transition">
+                                <i data-lucide="line-chart" class="w-4 h-4 text-amber-500"></i> 4. KPIs & Monitoramento
+                            </a>
+                            <a href="#retencao" class="sidebar-link flex items-center gap-2.5 px-3 py-2 text-sm rounded-lg hover:bg-slate-800 text-slate-300 transition">
+                                <i data-lucide="user-check" class="w-4 h-4 text-amber-500"></i> 5. Engajamento & Retenção
+                            </a>
+                            <a href="#upsell" class="sidebar-link flex items-center gap-2.5 px-3 py-2 text-sm rounded-lg hover:bg-slate-800 text-slate-300 transition">
+                                <i data-lucide="trending-up" class="w-4 h-4 text-amber-500"></i> 6. Expansão & Up-sell
+                            </a>
+                            <a href="#feedback" class="sidebar-link flex items-center gap-2.5 px-3 py-2 text-sm rounded-lg hover:bg-slate-800 text-slate-300 transition">
+                                <i data-lucide="message-square" class="w-4 h-4 text-amber-500"></i> 7. Feedback & Melhorias
+                            </a>
+                            <a href="#suporte" class="sidebar-link flex items-center gap-2.5 px-3 py-2 text-sm rounded-lg hover:bg-slate-800 text-slate-300 transition">
+                                <i data-lucide="cpu" class="w-4 h-4 text-amber-500"></i> 8. Ferramentas & Suporte
+                            </a>
+                            <a href="#renovacao" class="sidebar-link flex items-center gap-2.5 px-3 py-2 text-sm rounded-lg hover:bg-slate-800 text-slate-300 transition">
+                                <i data-lucide="refresh-cw" class="w-4 h-4 text-amber-500"></i> 9. Renovação & Ciclo
+                            </a>
+                        </nav>
+                    </div>
+
+                    <!-- Side Interactive Promo -->
+                    <div class="bg-gradient-to-br from-amber-500/10 to-transparent p-5 rounded-2xl border border-amber-500/20 space-y-3">
+                        <div class="flex items-center gap-2 text-amber-400 font-bold text-sm">
+                            <i data-lucide="award" class="w-4.5 h-4.5"></i> Qualidade Máxima
+                        </div>
+                        <p class="text-xs text-slate-300 leading-relaxed">Priorize o cliente acima de qualquer outra reunião interna. O sucesso dele é o nosso sucesso!</p>
+                    </div>
+                </aside>
+
+                <!-- Document Content Panel -->
+                <div class="lg:col-span-3 space-y-12">
+                    
+                    <!-- Search Bar in Panel -->
+                    <div class="flex items-center gap-3 bg-slate-900 border border-slate-850 px-4 py-3 rounded-2xl">
+                        <i data-lucide="search" class="w-5 h-5 text-slate-400"></i>
+                        <input type="text" id="manual-search" placeholder="Buscar no playbook (Ex: onboarding, kpi, up-sell...)" onkeyup="searchPlaybook()" class="bg-transparent border-none text-slate-100 placeholder-slate-400 text-sm focus:outline-none w-full">
+                    </div>
+
+                    <!-- 1. Introdução -->
+                    <section id="intro" class="scroll-mt-24 space-y-6 bg-slate-900/40 p-6 md:p-8 rounded-2xl border border-slate-800/60">
+                        <div class="flex items-center gap-3 border-b border-slate-800 pb-4">
+                            <div class="p-2 rounded-lg bg-amber-500/10 text-amber-400">
+                                <i data-lucide="book-open" class="w-6 h-6"></i>
+                            </div>
+                            <h2 class="text-2xl font-bold">1. Introdução ao Sucesso do Cliente</h2>
+                        </div>
+                        <div class="space-y-4 text-slate-300 text-sm md:text-base leading-relaxed">
+                            <h3 class="text-lg font-bold text-amber-400">1.1 O Papel do Sucesso do Cliente na G30 Educação Automotiva</h3>
+                            <p>O Sucesso do Cliente (Customer Success) na G30 não é apenas um departamento de atendimento; é uma filosofia de crescimento sustentável. O foco absoluto é apoiar donos de oficinas, autopeças e lojistas do segmento automotivo a otimizarem seus negócios.</p>
+                            <div class="p-4 bg-slate-950/60 border-l-4 border-amber-500 rounded-r-xl">
+                                <strong class="text-amber-400 font-semibold block text-xs uppercase mb-1">Nossa Missão / Propósito</strong>
+                                <p class="italic text-slate-200">"Cuidar proativamente da trilha dos clientes G30, sendo seu porta-voz e gerando a melhor experiência possível."</p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- 1.2 Pilares e Regras Inegociáveis -->
+                    <section id="pilares" class="scroll-mt-24 space-y-6 bg-slate-900/40 p-6 md:p-8 rounded-2xl border border-slate-800/60">
+                        <div class="flex items-center gap-3 border-b border-slate-800 pb-4">
+                            <div class="p-2 rounded-lg bg-amber-500/10 text-amber-400">
+                                <i data-lucide="shield-check" class="w-6 h-6"></i>
+                            </div>
+                            <h2 class="text-2xl font-bold">1.2 Pilares & Regras Inegociáveis</h2>
+                        </div>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <!-- Objetivos Específicos -->
+                            <div class="space-y-3">
+                                <h3 class="text-sm font-bold uppercase tracking-wider text-slate-400">Objetivos Específicos</h3>
+                                <ul class="space-y-2.5">
+                                    <li class="flex items-start gap-2 text-sm text-slate-300">
+                                        <i data-lucide="check" class="w-4 h-4 text-amber-500 mt-1 flex-shrink-0"></i>
+                                        <span>Garantir que os clientes atinjam seus objetivos de vendas e processos com a G30.</span>
+                                    </li>
+                                    <li class="flex items-start gap-2 text-sm text-slate-300">
+                                        <i data-lucide="check" class="w-4 h-4 text-amber-500 mt-1 flex-shrink-0"></i>
+                                        <span>Garantir a melhor experiência integrada do mercado.</span>
+                                    </li>
+                                    <li class="flex items-start gap-2 text-sm text-slate-300">
+                                        <i data-lucide="check" class="w-4 h-4 text-amber-500 mt-1 flex-shrink-0"></i>
+                                        <span>Apoiar o cliente utilizando de forma estratégica todos os recursos internos disponíveis.</span>
+                                    </li>
+                                    <li class="flex items-start gap-2 text-sm text-slate-300">
+                                        <i data-lucide="check" class="w-4 h-4 text-amber-500 mt-1 flex-shrink-0"></i>
+                                        <span>Agir de forma proativa, prevendo desalinhamentos ou gargalos na operação do cliente.</span>
+                                    </li>
+                                    <li class="flex items-start gap-2 text-sm text-slate-300">
+                                        <i data-lucide="check" class="w-4 h-4 text-amber-500 mt-1 flex-shrink-0"></i>
+                                        <span>Ser a voz do cliente na G30, refinando a entrega de produtos e metodologias com base em dados de feedbacks reais.</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            
+                            <!-- Regras não negociáveis -->
+                            <div class="space-y-3 bg-slate-950/60 p-5 rounded-xl border border-slate-800">
+                                <h3 class="text-sm font-bold uppercase tracking-wider text-amber-400 flex items-center gap-2">
+                                    <i data-lucide="alert-octagon" class="w-4 h-4"></i> Regras Não Negociáveis
+                                </h3>
+                                <ul class="space-y-3">
+                                    <li class="flex gap-2.5 text-sm text-slate-300">
+                                        <span class="w-6 h-6 rounded bg-amber-500/20 text-amber-400 flex items-center justify-center font-bold text-xs flex-shrink-0">01</span>
+                                        <p><strong class="text-slate-100">Cliente em Primeiro Lugar:</strong> Priorizamos o cliente acima de qualquer demanda ou reunião interna.</p>
+                                    </li>
+                                    <li class="flex gap-2.5 text-sm text-slate-300">
+                                        <span class="w-6 h-6 rounded bg-amber-500/20 text-amber-400 flex items-center justify-center font-bold text-xs flex-shrink-0">02</span>
+                                        <p><strong class="text-slate-100">Registro no CRM:</strong> Registrar toda e qualquer informação e atualização do cliente no sistema.</p>
+                                    </li>
+                                    <li class="flex gap-2.5 text-sm text-slate-300">
+                                        <span class="w-6 h-6 rounded bg-amber-500/20 text-amber-400 flex items-center justify-center font-bold text-xs flex-shrink-0">03</span>
+                                        <p><strong class="text-slate-100">Feedback Imediato:</strong> Não deixar o cliente sem resposta e dar retorno para todas as pendências.</p>
+                                    </li>
+                                    <li class="flex gap-2.5 text-sm text-slate-300">
+                                        <span class="w-6 h-6 rounded bg-amber-500/20 text-amber-400 flex items-center justify-center font-bold text-xs flex-shrink-0">04</span>
+                                        <p><strong class="text-slate-100">Análise de Causa-Raiz:</strong> Investigar e mapear a origem real dos problemas para reduzir abertura de chamados.</p>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- 1.3 Job Description do Navegador -->
+                    <section id="navigator" class="scroll-mt-24 space-y-6 bg-slate-900/40 p-6 md:p-8 rounded-2xl border border-slate-800/60">
+                        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-slate-800 pb-4">
+                            <div class="flex items-center gap-3">
+                                <div class="p-2 rounded-lg bg-amber-500/10 text-amber-400">
+                                    <i data-lucide="user-cog" class="w-6 h-6"></i>
+                                </div>
+                                <div>
+                                    <h2 class="text-2xl font-bold">1.3 Job Description: O Navegador G30</h2>
+                                    <p class="text-xs text-slate-400">As 16 responsabilidades chave do nosso time de CS</p>
+                                </div>
+                            </div>
+                            <!-- Counter / Filter Badge -->
+                            <div class="text-xs bg-slate-900 border border-slate-850 py-1.5 px-3 rounded-full text-slate-300 w-fit">
+                                <span class="font-bold text-amber-400">16</span> Funções Mapeadas
+                            </div>
+                        </div>
+
+                        <!-- Grid of navigator responsibilities -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <!-- JS Card Generator -->
+                            <div class="navigator-card p-4 rounded-xl bg-slate-950/40 hover:bg-slate-900 border border-slate-800 transition flex gap-3">
+                                <span class="w-8 h-8 rounded-lg bg-slate-900 border border-slate-800 text-amber-400 flex items-center justify-center font-bold text-xs flex-shrink-0 mt-0.5">01</span>
+                                <p class="text-sm text-slate-300 leading-relaxed"><strong class="text-slate-100 block mb-0.5">Integração de Novos Clientes:</strong> Auxiliar no processo de onboarding, garantindo a compreensão total dos produtos e serviços.</p>
+                            </div>
+                            <div class="navigator-card p-4 rounded-xl bg-slate-950/40 hover:bg-slate-900 border border-slate-800 transition flex gap-3">
+                                <span class="w-8 h-8 rounded-lg bg-slate-900 border border-slate-800 text-amber-400 flex items-center justify-center font-bold text-xs flex-shrink-0 mt-0.5">02</span>
+                                <p class="text-sm text-slate-300 leading-relaxed"><strong class="text-slate-100 block mb-0.5">Acompanhamento e Padrões:</strong> Monitorar a utilização dos clientes, identificando hábitos para prever ativamente possíveis desafios.</p>
+                            </div>
+                            <div class="navigator-card p-4 rounded-xl bg-slate-950/40 hover:bg-slate-900 border border-slate-800 transition flex gap-3">
+                                <span class="w-8 h-8 rounded-lg bg-slate-900 border border-slate-800 text-amber-400 flex items-center justify-center font-bold text-xs flex-shrink-0 mt-0.5">03</span>
+                                <p class="text-sm text-slate-300 leading-relaxed"><strong class="text-slate-100 block mb-0.5">Coleta de Performance:</strong> Monitorar de perto e registrar as métricas de evolução de cada lojista assistido.</p>
+                            </div>
+                            <div class="navigator-card p-4 rounded-xl bg-slate-950/40 hover:bg-slate-900 border border-slate-800 transition flex gap-3">
+                                <span class="w-8 h-8 rounded-lg bg-slate-900 border border-slate-800 text-amber-400 flex items-center justify-center font-bold text-xs flex-shrink-0 mt-0.5">04</span>
+                                <p class="text-sm text-slate-300 leading-relaxed"><strong class="text-slate-100 block mb-0.5">Ligações Semanais:</strong> Realizar contatos via áudio para acompanhar a aplicação prática do consagrado método G30.</p>
+                            </div>
+                            <div class="navigator-card p-4 rounded-xl bg-slate-950/40 hover:bg-slate-900 border border-slate-800 transition flex gap-3">
+                                <span class="w-8 h-8 rounded-lg bg-slate-900 border border-slate-800 text-amber-400 flex items-center justify-center font-bold text-xs flex-shrink-0 mt-0.5">05</span>
+                                <p class="text-sm text-slate-300 leading-relaxed"><strong class="text-slate-100 block mb-0.5">Vídeo Chamadas Mensais:</strong> Promover reuniões focadas na coleta de dados mensais e direcionamento estratégico de próximos passos.</p>
+                            </div>
+                            <div class="navigator-card p-4 rounded-xl bg-slate-950/40 hover:bg-slate-900 border border-slate-800 transition flex gap-3">
+                                <span class="w-8 h-8 rounded-lg bg-slate-900 border border-slate-800 text-amber-400 flex items-center justify-center font-bold text-xs flex-shrink-0 mt-0.5">06</span>
+                                <p class="text-sm text-slate-300 leading-relaxed"><strong class="text-slate-100 block mb-0.5">Suporte Proativo:</strong> Compartilhar materiais e conteúdos adicionais, mantendo contato de suporte constante.</p>
+                            </div>
+                            <div class="navigator-card p-4 rounded-xl bg-slate-950/40 hover:bg-slate-900 border border-slate-800 transition flex gap-3">
+                                <span class="w-8 h-8 rounded-lg bg-slate-900 border border-slate-800 text-amber-400 flex items-center justify-center font-bold text-xs flex-shrink-0 mt-0.5">07</span>
+                                <p class="text-sm text-slate-300 leading-relaxed"><strong class="text-slate-100 block mb-0.5">Treinamentos Contínuos:</strong> Capacitar o time do lojista no uso das soluções digitais e processos propostos.</p>
+                            </div>
+                            <div class="navigator-card p-4 rounded-xl bg-slate-950/40 hover:bg-slate-900 border border-slate-800 transition flex gap-3">
+                                <span class="w-8 h-8 rounded-lg bg-slate-900 border border-slate-800 text-amber-400 flex items-center justify-center font-bold text-xs flex-shrink-0 mt-0.5">08</span>
+                                <p class="text-sm text-slate-300 leading-relaxed"><strong class="text-slate-100 block mb-0.5">Gestão de Agenda:</strong> Lembrar e garantir a presença do cliente nas agendas, sessões e eventos semanais.</p>
+                            </div>
+                            <div class="navigator-card p-4 rounded-xl bg-slate-950/40 hover:bg-slate-900 border border-slate-800 transition flex gap-3">
+                                <span class="w-8 h-8 rounded-lg bg-slate-900 border border-slate-800 text-amber-400 flex items-center justify-center font-bold text-xs flex-shrink-0 mt-0.5">09</span>
+                                <p class="text-sm text-slate-300 leading-relaxed"><strong class="text-slate-100 block mb-0.5">Análise e Direcionamento:</strong> Identificar brechas operacionais e traçar planos eficientes de contorno.</p>
+                            </div>
+                            <div class="navigator-card p-4 rounded-xl bg-slate-950/40 hover:bg-slate-900 border border-slate-800 transition flex gap-3">
+                                <span class="w-8 h-8 rounded-lg bg-slate-900 border border-slate-800 text-amber-400 flex items-center justify-center font-bold text-xs flex-shrink-0 mt-0.5">10</span>
+                                <p class="text-sm text-slate-300 leading-relaxed"><strong class="text-slate-100 block mb-0.5">Gestão de Expectativas:</strong> Alinhar expectativas realistas do que as ferramentas e assessorias trazem a curto/médio prazo.</p>
+                            </div>
+                            <div class="navigator-card p-4 rounded-xl bg-slate-950/40 hover:bg-slate-900 border border-slate-800 transition flex gap-3">
+                                <span class="w-8 h-8 rounded-lg bg-slate-900 border border-slate-800 text-amber-400 flex items-center justify-center font-bold text-xs flex-shrink-0 mt-0.5">11</span>
+                                <p class="text-sm text-slate-300 leading-relaxed"><strong class="text-slate-100 block mb-0.5">Mitigação de Riscos:</strong> Identificar sinais de descontentamento e agir de forma corretiva imediatamente.</p>
+                            </div>
+                            <div class="navigator-card p-4 rounded-xl bg-slate-950/40 hover:bg-slate-900 border border-slate-800 transition flex gap-3">
+                                <span class="w-8 h-8 rounded-lg bg-slate-900 border border-slate-800 text-amber-400 flex items-center justify-center font-bold text-xs flex-shrink-0 mt-0.5">12</span>
+                                <p class="text-sm text-slate-300 leading-relaxed"><strong class="text-slate-100 block mb-0.5">Coleta de Feedbacks:</strong> Conversar e compilar avaliações para passar insights diretos à equipe de produto.</p>
+                            </div>
+                            <div class="navigator-card p-4 rounded-xl bg-slate-950/40 hover:bg-slate-900 border border-slate-800 transition flex gap-3">
+                                <span class="w-8 h-8 rounded-lg bg-slate-900 border border-slate-800 text-amber-400 flex items-center justify-center font-bold text-xs flex-shrink-0 mt-0.5">13</span>
+                                <p class="text-sm text-slate-300 leading-relaxed"><strong class="text-slate-100 block mb-0.5">Upsell & Cross-sell:</strong> Mapear momento ideal para migração do cliente do G30 para o Lions Car Club.</p>
+                            </div>
+                            <div class="navigator-card p-4 rounded-xl bg-slate-950/40 hover:bg-slate-900 border border-slate-800 transition flex gap-3">
+                                <span class="w-8 h-8 rounded-lg bg-slate-900 border border-slate-800 text-amber-400 flex items-center justify-center font-bold text-xs flex-shrink-0 mt-0.5">14</span>
+                                <p class="text-sm text-slate-300 leading-relaxed"><strong class="text-slate-100 block mb-0.5">Resolução de Conflitos:</strong> Tratar problemas e reclamações com máxima agilidade e empatia para reverter cenários.</p>
+                            </div>
+                            <div class="navigator-card p-4 rounded-xl bg-slate-950/40 hover:bg-slate-900 border border-slate-800 transition flex gap-3">
+                                <span class="w-8 h-8 rounded-lg bg-slate-900 border border-slate-800 text-amber-400 flex items-center justify-center font-bold text-xs flex-shrink-0 mt-0.5">15</span>
+                                <p class="text-sm text-slate-300 leading-relaxed"><strong class="text-slate-100 block mb-0.5">Relacionamento Sólido:</strong> Estabelecer um canal de comunicação de extrema confiança, sendo o rosto amigo da G30.</p>
+                            </div>
+                            <div class="navigator-card p-4 rounded-xl bg-slate-950/40 hover:bg-slate-900 border border-slate-800 transition flex gap-3">
+                                <span class="w-8 h-8 rounded-lg bg-slate-900 border border-slate-800 text-amber-400 flex items-center justify-center font-bold text-xs flex-shrink-0 mt-0.5">16</span>
+                                <p class="text-sm text-slate-300 leading-relaxed"><strong class="text-slate-100 block mb-0.5">Colaboração Interna:</strong> Unir-se com vendas, marketing e produto para levar soluções inovadoras ao setor.</p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- 2. Onboarding do Cliente (INTERACTIVE TABS) -->
+                    <section id="onboarding" class="scroll-mt-24 space-y-6 bg-slate-900/40 p-6 md:p-8 rounded-2xl border border-slate-800/60">
+                        <div class="flex items-center gap-3 border-b border-slate-800 pb-4">
+                            <div class="p-2 rounded-lg bg-amber-500/10 text-amber-400">
+                                <i data-lucide="rocket" class="w-6 h-6"></i>
+                            </div>
+                            <h2 class="text-2xl font-bold">2. Processo de Onboarding</h2>
+                        </div>
+                        <p class="text-sm text-slate-300">O Onboarding é o marco zero da jornada do nosso cliente. Um alinhamento bem executado reduz o churn prematuro e cria um elo inabalável de parceria.</p>
+
+                        <!-- Tab Selector -->
+                        <div class="flex gap-2 border-b border-slate-800 p-1 bg-slate-950/60 rounded-xl">
+                            <button onclick="switchOnboardTab('g30')" id="tab-btn-g30" class="flex-1 py-2 text-center text-sm font-semibold rounded-lg bg-amber-500 text-slate-950 transition">
+                                Programa G30
+                            </button>
+                            <button onclick="switchOnboardTab('lions')" id="tab-btn-lions" class="flex-1 py-2 text-center text-sm font-semibold rounded-lg text-slate-400 hover:text-slate-200 transition">
+                                Lions Car Club
+                            </button>
+                        </div>
+
+                        <!-- Tab Content: G30 -->
+                        <div id="tab-onboard-g30" class="space-y-4">
+                            <div class="flex justify-between items-start gap-4">
+                                <div>
+                                    <h3 class="text-lg font-bold text-amber-400 flex items-center gap-2">
+                                        <i data-lucide="folder-open" class="w-5 h-5"></i> Onboarding Programa G30
+                                    </h3>
+                                    <p class="text-xs text-slate-400 mt-1">Guia para integração de novos donos de lojas no programa de aceleração.</p>
+                                </div>
+                                <a href="https://www.canva.com/design/DAGAW-jRqds/s5Vhk64OVE2IKPkVsTORWq/edit" target="_blank" class="px-3 py-1.5 bg-amber-500/15 border border-amber-500/20 rounded-lg text-amber-400 text-xs font-semibold hover:bg-amber-500 hover:text-slate-950 transition flex items-center gap-1">
+                                    Ver Canva <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                                </a>
+                            </div>
+
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-2">
+                                <div class="bg-slate-950/60 p-4 rounded-xl border border-slate-800/80">
+                                    <h4 class="text-xs font-bold uppercase text-slate-400 tracking-wider mb-2">Checklist de Coleta de Dados</h4>
+                                    <ul class="space-y-2 text-xs text-slate-300">
+                                        <li class="flex items-center gap-2"><input type="checkbox" class="accent-amber-500 rounded"> Mapeamento Completo do Perfil da Loja</li>
+                                        <li class="flex items-center gap-2"><input type="checkbox" class="accent-amber-500 rounded"> Média de Veículos / Estoque Atual</li>
+                                        <li class="flex items-center gap-2"><input type="checkbox" class="accent-amber-500 rounded"> Mapeamento do Tráfego Atual</li>
+                                        <li class="flex items-center gap-2"><input type="checkbox" class="accent-amber-500 rounded"> Média de Faturamento e Vendas Mensais</li>
+                                        <li class="flex items-center gap-2"><input type="checkbox" class="accent-amber-500 rounded"> Estrutura da Equipe de Vendas Atual</li>
+                                    </ul>
+                                </div>
+                                <div class="bg-slate-950/60 p-4 rounded-xl border border-slate-800/80 space-y-3">
+                                    <h4 class="text-xs font-bold uppercase text-slate-400 tracking-wider">Entregas e Alinhamentos</h4>
+                                    <p class="text-xs text-slate-300">Explicação minuciosa dos benefícios e da trilha das 12 sessões G30. Agendamento das sessões iniciais com os consultores no ato do onboarding.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Tab Content: Lions -->
+                        <div id="tab-onboard-lions" class="space-y-4 hidden">
+                            <div class="flex justify-between items-start gap-4">
+                                <div>
+                                    <h3 class="text-lg font-bold text-amber-400 flex items-center gap-2">
+                                        <i data-lucide="gem" class="w-5 h-5"></i> Onboarding Lions Car Club
+                                    </h3>
+                                    <p class="text-xs text-slate-400 mt-1">Integração do ecossistema de elite Lions Car Club.</p>
+                                </div>
+                                <a href="https://www.canva.com/design/DAGEBFp-Qz0/Z-rrnxt4oVF19Wc-ZyBjww/edit" target="_blank" class="px-3 py-1.5 bg-amber-500/15 border border-amber-500/20 rounded-lg text-amber-400 text-xs font-semibold hover:bg-amber-500 hover:text-slate-950 transition flex items-center gap-1">
+                                    Ver Canva <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                                </a>
+                            </div>
+
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-2">
+                                <div class="bg-slate-950/60 p-4 rounded-xl border border-slate-800/80 space-y-2">
+                                    <h4 class="text-xs font-bold uppercase text-slate-400 tracking-wider">Metas Customizadas</h4>
+                                    <p class="text-xs text-slate-300">O Onboarding foca em mapear desafios específicos do lojista (ex: automação de funil de vendas, branding institucional e estruturação comportamental de líderes).</p>
+                                    <p class="text-xs text-slate-400">Desenvolvimento de um plano de ação personalizado focado em resultados rápidos de caixa.</p>
+                                </div>
+                                <div class="bg-slate-950/60 p-4 rounded-xl border border-slate-800/80 space-y-2">
+                                    <h4 class="text-xs font-bold uppercase text-slate-400 tracking-wider">Canalizações & Plataforma</h4>
+                                    <ul class="space-y-1.5 text-xs text-slate-300">
+                                        <li class="flex items-center gap-1.5"><i data-lucide="circle-dot" class="w-3 h-3 text-amber-500"></i> Agendamento de sessões premium com Guga</li>
+                                        <li class="flex items-center gap-1.5"><i data-lucide="circle-dot" class="w-3 h-3 text-amber-500"></i> Envio do cronograma de mesas redondas</li>
+                                        <li class="flex items-center gap-1.5"><i data-lucide="circle-dot" class="w-3 h-3 text-amber-500"></i> Inclusão do cliente nos grupos VIPs de networking</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- 3. Metodologia de Entregas -->
+                    <section id="entregas" class="scroll-mt-24 space-y-6 bg-slate-900/40 p-6 md:p-8 rounded-2xl border border-slate-800/60">
+                        <div class="flex items-center gap-3 border-b border-slate-800 pb-4">
+                            <div class="p-2 rounded-lg bg-amber-500/10 text-amber-400">
+                                <i data-lucide="repeat" class="w-6 h-6"></i>
+                            </div>
+                            <h2 class="text-2xl font-bold">3. Entregas & Interações Recorrentes</h2>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            
+                            <!-- Metodologia G30 -->
+                            <div class="space-y-4 p-5 rounded-xl bg-slate-950/60 border border-slate-850">
+                                <span class="text-xs font-bold uppercase px-2.5 py-1 rounded bg-amber-500/10 text-amber-400 border border-amber-500/20">Programa G30</span>
+                                <h3 class="text-lg font-bold">A Metodologia de 12 Sessões</h3>
+                                <p class="text-xs text-slate-300 leading-relaxed">Uma jornada passo a passo construída para estruturar processos operacionais de ponta a ponta nas lojas e oficinas mecânicas do Brasil.</p>
+                                
+                                <div class="space-y-3 pt-2">
+                                    <div class="p-3 bg-slate-900 rounded-lg border border-slate-800">
+                                        <h4 class="text-xs font-bold text-amber-400 flex items-center gap-1.5">
+                                            <span class="w-5 h-5 rounded-full bg-amber-500/10 text-amber-400 flex items-center justify-center text-[10px]">1</span> Planejamento e Acompanhamento
+                                        </h4>
+                                        <p class="text-[11px] text-slate-400 mt-1">Roteiros claros e definidos para cada uma das 12 sessões de consultoria focada em crescimento sustentado.</p>
+                                    </div>
+                                    <div class="p-3 bg-slate-900 rounded-lg border border-slate-800">
+                                        <h4 class="text-xs font-bold text-amber-400 flex items-center gap-1.5">
+                                            <span class="w-5 h-5 rounded-full bg-amber-500/10 text-amber-400 flex items-center justify-center text-[10px]">2</span> Recursos Educativos Auxiliares
+                                        </h4>
+                                        <p class="text-[11px] text-slate-400 mt-1">Uso cirúrgico de videoaulas exclusivas, trilhas educacionais gravadas e grupos de networking práticos.</p>
+                                    </div>
+                                    <div class="p-3 bg-slate-900 rounded-lg border border-slate-800">
+                                        <h4 class="text-xs font-bold text-amber-400 flex items-center gap-1.5">
+                                            <span class="w-5 h-5 rounded-full bg-amber-500/10 text-amber-400 flex items-center justify-center text-[10px]">3</span> Masterclasses & Dúvidas
+                                        </h4>
+                                        <p class="text-[11px] text-slate-400 mt-1">Plantões de dúvidas recorrentes que preparam e guiam os lojistas para aplicarem os conteúdos apresentados nas lives.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Metodologia Lions Car Club -->
+                            <div class="space-y-4 p-5 rounded-xl bg-slate-950/60 border border-slate-850 flex flex-col justify-between">
+                                <div class="space-y-4">
+                                    <span class="text-xs font-bold uppercase px-2.5 py-1 rounded bg-purple-500/10 text-purple-400 border border-purple-500/20">Lions Car Club</span>
+                                    <h3 class="text-lg font-bold">O Ecossistema Premium</h3>
+                                    <p class="text-xs text-slate-300 leading-relaxed">Interações sob medida focadas na evolução comportamental de líderes e implantação de ferramentas avançadas de inteligência de negócios.</p>
+
+                                    <div class="space-y-2 text-xs text-slate-400">
+                                        <div class="flex items-start gap-2 text-slate-300">
+                                            <i data-lucide="user-check" class="w-4 h-4 text-purple-400 mt-0.5 flex-shrink-0"></i>
+                                            <span>Sessões estratégicas diretas com o Guga (online ou encontros presenciais exclusivos).</span>
+                                        </div>
+                                        <div class="flex items-start gap-2 text-slate-300">
+                                            <i data-lucide="users" class="w-4 h-4 text-purple-400 mt-0.5 flex-shrink-0"></i>
+                                            <span>Mesas redondas e grupos de trabalho integrados para compartilhar as melhores práticas do país.</span>
+                                        </div>
+                                        <div class="flex items-start gap-2 text-slate-300">
+                                            <i data-lucide="sliders" class="w-4 h-4 text-purple-400 mt-0.5 flex-shrink-0"></i>
+                                            <span>Suporte avançado para implantação de automação de processos, canais comportamentais e funis de marketing digital.</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-3 bg-purple-500/5 rounded-lg border border-purple-500/10 text-center mt-4">
+                                    <p class="text-[10px] text-purple-300">Aceleração com alto foco estratégico, branding de alto valor e redesenho comportamental.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- 4. Monitoramento do Progresso e KPIs -->
+                    <section id="kpis" class="scroll-mt-24 space-y-6 bg-slate-900/40 p-6 md:p-8 rounded-2xl border border-slate-800/60">
+                        <div class="flex items-center gap-3 border-b border-slate-800 pb-4">
+                            <div class="p-2 rounded-lg bg-amber-500/10 text-amber-400">
+                                <i data-lucide="line-chart" class="w-6 h-6"></i>
+                            </div>
+                            <h2 class="text-2xl font-bold">4. Monitoramento do Progresso & Resultados</h2>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="space-y-3">
+                                <h3 class="text-sm font-bold uppercase tracking-wider text-slate-400">KPIs de Sucesso Mapeados</h3>
+                                <div class="grid grid-cols-2 gap-3">
+                                    <div class="p-3 rounded-xl bg-slate-950/60 border border-slate-850">
+                                        <span class="block text-amber-400 text-sm font-bold">Vendas & Lucro</span>
+                                        <span class="text-[10px] text-slate-400">Aumento real das receitas</span>
+                                    </div>
+                                    <div class="p-3 rounded-xl bg-slate-950/60 border border-slate-850">
+                                        <span class="block text-amber-400 text-sm font-bold">Mídias Sociais</span>
+                                        <span class="text-[10px] text-slate-400">Nível de engajamento online</span>
+                                    </div>
+                                    <div class="p-3 rounded-xl bg-slate-950/60 border border-slate-850">
+                                        <span class="block text-amber-400 text-sm font-bold">Taxa de Conversão</span>
+                                        <span class="text-[10px] text-slate-400">De orçamentos em vendas</span>
+                                    </div>
+                                    <div class="p-3 rounded-xl bg-slate-950/60 border border-slate-850">
+                                        <span class="block text-amber-400 text-sm font-bold">Equipes de Vendas</span>
+                                        <span class="text-[10px] text-slate-400">Desenvolvimento humano</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="p-5 rounded-xl bg-slate-950/60 border border-slate-850 space-y-3">
+                                <h3 class="text-sm font-bold uppercase text-slate-300">Rotinas de Acompanhamento</h3>
+                                <p class="text-xs text-slate-400 leading-relaxed">Os Navegadores devem registrar feedbacks recorrentes de forma minuciosa no CRM, usando planilhas de acompanhamento e relatórios consolidados de sessão para avaliar o Health Score individual de cada cliente.</p>
+                                <button onclick="openModal('modal-score')" class="w-full py-2 bg-amber-500 text-slate-950 text-xs font-bold rounded-lg hover:bg-amber-400 transition flex items-center justify-center gap-1">
+                                    <i data-lucide="play" class="w-3.5 h-3.5"></i> Abrir Simulador de Saúde do Cliente
+                                </button>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- 5. Engajamento e Retenção -->
+                    <section id="retencao" class="scroll-mt-24 space-y-6 bg-slate-900/40 p-6 md:p-8 rounded-2xl border border-slate-800/60">
+                        <div class="flex items-center gap-3 border-b border-slate-800 pb-4">
+                            <div class="p-2 rounded-lg bg-amber-500/10 text-amber-400">
+                                <i data-lucide="user-check" class="w-6 h-6"></i>
+                            </div>
+                            <h2 class="text-2xl font-bold">5. Engajamento & Retenção</h2>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="space-y-3">
+                                <h3 class="text-sm font-bold uppercase tracking-wider text-slate-400">Estratégias de Comunicação</h3>
+                                <p class="text-xs text-slate-300 leading-relaxed">Garantir fluxos contínuos de WhatsApp focado em auxílio prático, envio de informativos atualizados e e-mails de acompanhamento de rotina.</p>
+                                <p class="text-xs text-slate-300 leading-relaxed">Convidar e integrar os clientes em novos webinars, encontros regionais de networking e conteúdos exclusivos para garantir foco na aplicação.</p>
+                            </div>
+
+                            <div class="p-5 rounded-xl bg-slate-950/60 border border-slate-850 space-y-3">
+                                <h3 class="text-xs font-bold uppercase text-red-400 flex items-center gap-1.5">
+                                    <i data-lucide="shield-alert" class="w-4 h-4"></i> Prevenção ativa de Cancelamento
+                                </h3>
+                                <p class="text-xs text-slate-300">Identifique com urgência sinais nítidos de desengajamento:</p>
+                                <ul class="space-y-1.5 text-[11px] text-slate-400">
+                                    <li class="flex items-center gap-1.5"><i data-lucide="x" class="w-3 h-3 text-red-500"></i> Falta a sessões sem reagendar de forma breve.</li>
+                                    <li class="flex items-center gap-1.5"><i data-lucide="x" class="w-3 h-3 text-red-500"></i> Baixo uso da plataforma de videoaulas.</li>
+                                    <li class="flex items-center gap-1.5"><i data-lucide="x" class="w-3 h-3 text-red-500"></i> Respostas curtas ou demoradas no WhatsApp de suporte.</li>
+                                </ul>
+                                <p class="text-[11px] text-slate-300 italic pt-1">Ação Preventiva: Realizar imediatamente uma reunião de realinhamento estratégico e apoiar no redesenho dos planos de ação do lojista.</p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- 6. Expansão e Up-sell -->
+                    <section id="upsell" class="scroll-mt-24 space-y-6 bg-slate-900/40 p-6 md:p-8 rounded-2xl border border-slate-800/60">
+                        <div class="flex items-center gap-3 border-b border-slate-800 pb-4">
+                            <div class="p-2 rounded-lg bg-amber-500/10 text-amber-400">
+                                <i data-lucide="trending-up" class="w-6 h-6"></i>
+                            </div>
+                            <h2 class="text-2xl font-bold">6. Expansão & Up-sell</h2>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="space-y-3">
+                                <h3 class="text-sm font-bold uppercase tracking-wider text-slate-400">Identificando o Momento</h3>
+                                <p class="text-xs text-slate-300 leading-relaxed">Donos de lojas que estão crescendo as operações rapidamente no Programa G30, com alta taxa de aplicação, equipe madura de vendas e processos operacionais estáveis.</p>
+                                <p class="text-xs text-slate-400">Esses clientes estão prontos para migrar para o Lions Car Club, buscando automatizações e abordagens mais estratégicas de negócios.</p>
+                            </div>
+
+                            <div class="p-5 rounded-xl bg-slate-950/60 border border-slate-850 space-y-3">
+                                <h3 class="text-sm font-bold text-amber-400">Como Abordar o Up-sell?</h3>
+                                <p class="text-xs text-slate-300 leading-relaxed">Introduza a migração de forma natural e sem pressões desnecessárias, preferencialmente durante sessões focadas na revisão de resultados expressivos alcançados.</p>
+                                <p class="text-xs text-slate-300">Mostre as metas futuras e como o Lions Car Club acelerará ainda mais esses números com automação e liderança avançada.</p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- 7. Feedback e Melhorias -->
+                    <section id="feedback" class="scroll-mt-24 space-y-6 bg-slate-900/40 p-6 md:p-8 rounded-2xl border border-slate-800/60">
+                        <div class="flex items-center gap-3 border-b border-slate-800 pb-4">
+                            <div class="p-2 rounded-lg bg-amber-500/10 text-amber-400">
+                                <i data-lucide="message-square" class="w-6 h-6"></i>
+                            </div>
+                            <h2 class="text-2xl font-bold">7. Feedback & Melhoria Contínua</h2>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="space-y-3">
+                                <h3 class="text-sm font-bold uppercase tracking-wider text-slate-400">Fluxos de Coleta</h3>
+                                <p class="text-xs text-slate-300 leading-relaxed">Colete feedbacks formais em todos os marcos principais da jornada: final do Onboarding, final do primeiro mês de sessões, no meio do ciclo de aceleração e no fechamento definitivo de ciclo.</p>
+                                <p class="text-xs text-slate-300">As pesquisas de NPS ajudam a prever problemas operacionais internos de suporte com extrema agilidade.</p>
+                            </div>
+
+                            <div class="p-5 rounded-xl bg-slate-950/60 border border-slate-850 space-y-2">
+                                <h3 class="text-sm font-bold text-amber-400">Melhoria de Processo</h3>
+                                <p class="text-xs text-slate-300">Reúna o time de CS quinzenalmente para mapear e analisar as respostas coletadas. Implemente as melhorias necessárias na grade de aulas, nas trilhas e nas rotinas operacionais.</p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- 8. Ferramentas e Suporte -->
+                    <section id="suporte" class="scroll-mt-24 space-y-6 bg-slate-900/40 p-6 md:p-8 rounded-2xl border border-slate-800/60">
+                        <div class="flex items-center gap-3 border-b border-slate-800 pb-4">
+                            <div class="p-2 rounded-lg bg-amber-500/10 text-amber-400">
+                                <i data-lucide="cpu" class="w-6 h-6"></i>
+                            </div>
+                            <h2 class="text-2xl font-bold">8. Ferramentas & Suporte</h2>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                            <div class="p-4 rounded-xl bg-slate-950/60 border border-slate-850 space-y-2">
+                                <div class="w-8 h-8 rounded bg-amber-500/15 text-amber-400 flex items-center justify-center font-bold text-xs"><i data-lucide="play-circle" class="w-4 h-4"></i></div>
+                                <h4 class="text-sm font-bold">EAD & Vídeo</h4>
+                                <p class="text-xs text-slate-400">Plataforma oficial de videoaulas e materiais de apoio.</p>
+                            </div>
+                            <div class="p-4 rounded-xl bg-slate-950/60 border border-slate-850 space-y-2">
+                                <div class="w-8 h-8 rounded bg-green-500/15 text-green-400 flex items-center justify-center font-bold text-xs"><i data-lucide="message-circle" class="w-4 h-4"></i></div>
+                                <h4 class="text-sm font-bold">WhatsApp Business</h4>
+                                <p class="text-xs text-slate-400">Comunicação ágil e contatos diários de apoio de rotina.</p>
+                            </div>
+                            <div class="p-4 rounded-xl bg-slate-950/60 border border-slate-850 space-y-2">
+                                <div class="w-8 h-8 rounded bg-blue-500/15 text-blue-400 flex items-center justify-center font-bold text-xs"><i data-lucide="database" class="w-4 h-4"></i></div>
+                                <h4 class="text-sm font-bold">Plataforma CRM</h4>
+                                <p class="text-xs text-slate-400">Registro de reuniões, envios de materiais e Health Score.</p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- 9. Renovação e Ciclo -->
+                    <section id="renovacao" class="scroll-mt-24 space-y-6 bg-slate-900/40 p-6 md:p-8 rounded-2xl border border-slate-800/60">
+                        <div class="flex items-center gap-3 border-b border-slate-800 pb-4">
+                            <div class="p-2 rounded-lg bg-amber-500/10 text-amber-400">
+                                <i data-lucide="refresh-cw" class="w-6 h-6"></i>
+                            </div>
+                            <h2 class="text-2xl font-bold">9. Conclusão do Ciclo & Renovação</h2>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="space-y-3">
+                                <h3 class="text-sm font-bold uppercase tracking-wider text-slate-400">Encerramento com Valor</h3>
+                                <p class="text-xs text-slate-300 leading-relaxed">No final de ciclo de um cliente, agende uma sessão final robusta para consolidação e revisão completa de métricas alcançadas e feedbacks.</p>
+                                <p class="text-xs text-slate-300 leading-relaxed">Apresente um gráfico de crescimento e desenhe com o cliente os próximos desafios e áreas de gargalo.</p>
+                            </div>
+
+                            <div class="p-5 rounded-xl bg-slate-950/60 border border-slate-850 space-y-3">
+                                <h3 class="text-sm font-bold text-amber-400">A Estratégia de Renovação</h3>
+                                <p class="text-xs text-slate-300 leading-relaxed">Engaje o cliente destacando as próximas metas comerciais. Reforce o papel da G30 na estruturação comportamental contínua da sua equipe de vendas.</p>
+                                <p class="text-xs text-slate-400">A renovação deve focar na criação constante de valor e na superação do plano de ação inicial.</p>
+                            </div>
+                        </div>
+                    </section>
+
+                </div>
+            </div>
+        </div>
+
+
+        <!-- ================= MODO APRESENTAÇÃO (SLIDES) ================= -->
+        <div id="section-presentation" class="hidden space-y-8">
+            
+            <!-- Quick presentation controls and progress bar -->
+            <div class="bg-slate-900 p-4 rounded-2xl border border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4">
+                <div class="flex items-center gap-2">
+                    <span class="text-xs uppercase font-bold tracking-wider text-slate-400">Progresso dos Slides:</span>
+                    <span id="slide-number-display" class="text-xs font-bold bg-amber-500/10 text-amber-400 px-2 py-0.5 rounded border border-amber-500/20">Slide 1 de 9</span>
+                </div>
+                <!-- Controls -->
+                <div class="flex items-center gap-3">
+                    <button onclick="prevSlide()" class="w-10 h-10 rounded-xl bg-slate-850 hover:bg-slate-800 border border-slate-750 flex items-center justify-center transition text-slate-300 hover:text-amber-500">
+                        <i data-lucide="chevron-left" class="w-5 h-5"></i>
+                    </button>
+                    <button onclick="nextSlide()" class="w-10 h-10 rounded-xl bg-slate-850 hover:bg-slate-800 border border-slate-750 flex items-center justify-center transition text-slate-300 hover:text-amber-500">
+                        <i data-lucide="chevron-right" class="w-5 h-5"></i>
+                    </button>
+                    <button onclick="toggleFullScreen()" class="px-3 py-2 text-xs bg-slate-800 hover:bg-slate-750 rounded-xl font-semibold border border-slate-700 flex items-center gap-1.5 transition">
+                        <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i> Tela Cheia
+                    </button>
+                </div>
+            </div>
+
+            <!-- Slide Canvas Panel -->
+            <div id="presentation-container" class="bg-gradient-to-br from-slate-900 via-slate-900 to-slate-950 p-6 md:p-12 rounded-3xl border border-slate-800/80 min-h-[500px] flex flex-col justify-between relative overflow-hidden transition-all duration-300 shadow-2xl">
+                
+                <!-- Background visual details -->
+                <div class="absolute -top-40 -right-40 w-80 h-80 bg-amber-500/5 rounded-full blur-3xl pointer-events-none"></div>
+                <div class="absolute -bottom-40 -left-40 w-80 h-80 bg-purple-500/5 rounded-full blur-3xl pointer-events-none"></div>
+
+                <!-- Slide Slide Content -->
+                <div id="slide-content-wrapper" class="space-y-6 z-10 transition-opacity duration-300">
+                    <!-- Dynamic Slide Content injected by JS -->
+                </div>
+
+                <!-- Slide Footer -->
+                <div class="border-t border-slate-800/60 pt-6 mt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-400 z-10">
+                    <div class="flex items-center gap-2">
+                        <div class="w-2 h-2 rounded-full bg-amber-500 animate-pulse"></div>
+                        <span>G30 Educação Automotiva</span>
+                    </div>
+                    <span>Use as setas do teclado (← / →) para navegar facilmente</span>
+                </div>
+            </div>
+
+            <!-- Slides Index Quick Links -->
+            <div class="bg-slate-900 p-4 rounded-2xl border border-slate-800">
+                <h4 class="text-xs font-bold uppercase text-slate-400 tracking-wider mb-2.5">Índice da Apresentação</h4>
+                <div class="flex flex-wrap gap-2">
+                    <!-- Generated slide index buttons -->
+                    <button onclick="goToSlide(0)" class="slide-index-btn px-3 py-1.5 text-xs rounded-lg bg-amber-500 text-slate-950 font-semibold transition">1. Introdução</button>
+                    <button onclick="goToSlide(1)" class="slide-index-btn px-3 py-1.5 text-xs rounded-lg bg-slate-800 hover:bg-slate-750 text-slate-300 font-semibold transition">2. Pilares</button>
+                    <button onclick="goToSlide(2)" class="slide-index-btn px-3 py-1.5 text-xs rounded-lg bg-slate-800 hover:bg-slate-750 text-slate-300 font-semibold transition">3. Navegadores</button>
+                    <button onclick="goToSlide(3)" class="slide-index-btn px-3 py-1.5 text-xs rounded-lg bg-slate-800 hover:bg-slate-750 text-slate-300 font-semibold transition">4. Onboarding G30</button>
+                    <button onclick="goToSlide(4)" class="slide-index-btn px-3 py-1.5 text-xs rounded-lg bg-slate-800 hover:bg-slate-750 text-slate-300 font-semibold transition">5. Onboarding Lions</button>
+                    <button onclick="goToSlide(5)" class="slide-index-btn px-3 py-1.5 text-xs rounded-lg bg-slate-800 hover:bg-slate-750 text-slate-300 font-semibold transition">6. Metodologia G30</button>
+                    <button onclick="goToSlide(6)" class="slide-index-btn px-3 py-1.5 text-xs rounded-lg bg-slate-800 hover:bg-slate-750 text-slate-300 font-semibold transition">7. Metodologia Lions</button>
+                    <button onclick="goToSlide(7)" class="slide-index-btn px-3 py-1.5 text-xs rounded-lg bg-slate-800 hover:bg-slate-750 text-slate-300 font-semibold transition">8. Monitoramento & KPIs</button>
+                    <button onclick="goToSlide(8)" class="slide-index-btn px-3 py-1.5 text-xs rounded-lg bg-slate-800 hover:bg-slate-750 text-slate-300 font-semibold transition">9. Retenção & Up-sell</button>
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-slate-900 bg-slate-950 py-8 px-4 mt-12 text-center text-xs text-slate-400">
+        <p class="mb-2">G30 Educação Automotiva &copy; 2026. Todos os direitos reservados.</p>
+        <p class="max-w-md mx-auto text-slate-500 leading-relaxed">Playbook de uso confidencial e interno para as equipes de Sucesso do Cliente e Operações Estratégicas G30.</p>
+    </footer>
+
+    <!-- INTERACTIVE HEALTH SCORE SIMULATOR MODAL -->
+    <div id="modal-score" class="fixed inset-0 bg-slate-950/80 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden">
+        <div class="bg-slate-900 border border-slate-800 w-full max-w-xl rounded-3xl overflow-hidden shadow-2xl relative">
+            <div class="p-6 md:p-8 space-y-6">
+                <!-- Modal Header -->
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h2 class="text-xl font-bold text-amber-400 flex items-center gap-2">
+                            <i data-lucide="heart-pulse" class="w-5 h-5"></i> Health Score Calculator
+                        </h2>
+                        <p class="text-xs text-slate-400 mt-0.5">Simule a saúde do cliente e descubra ações corretivas preventivas.</p>
+                    </div>
+                    <button onclick="closeModal('modal-score')" class="p-1 rounded-lg bg-slate-850 hover:bg-slate-800 transition">
+                        <i data-lucide="x" class="w-5 h-5 text-slate-300"></i>
+                    </button>
+                </div>
+
+                <!-- Simulating Sliders -->
+                <div class="space-y-4">
+                    <!-- Metric 1 -->
+                    <div class="space-y-1.5">
+                        <div class="flex justify-between text-xs font-semibold text-slate-300">
+                            <span>Sessões Assistidas (Frequência)</span>
+                            <span id="score-lbl-sessions" class="text-amber-400">8 / 10</span>
+                        </div>
+                        <input type="range" id="score-val-sessions" min="0" max="10" value="8" oninput="updateHealthScore()" class="w-full accent-amber-500 bg-slate-800 rounded-lg h-2 cursor-pointer">
+                    </div>
+                    <!-- Metric 2 -->
+                    <div class="space-y-1.5">
+                        <div class="flex justify-between text-xs font-semibold text-slate-300">
+                            <span>Utilização EAD / Vídeo</span>
+                            <span id="score-lbl-ead" class="text-amber-400">7 / 10</span>
+                        </div>
+                        <input type="range" id="score-val-ead" min="0" max="10" value="7" oninput="updateHealthScore()" class="w-full accent-amber-500 bg-slate-800 rounded-lg h-2 cursor-pointer">
+                    </div>
+                    <!-- Metric 3 -->
+                    <div class="space-y-1.5">
+                        <div class="flex justify-between text-xs font-semibold text-slate-300">
+                            <span>Aplicação Prática do Método</span>
+                            <span id="score-lbl-method" class="text-amber-400">6 / 10</span>
+                        </div>
+                        <input type="range" id="score-val-method" min="0" max="10" value="6" oninput="updateHealthScore()" class="w-full accent-amber-500 bg-slate-800 rounded-lg h-2 cursor-pointer">
+                    </div>
+                    <!-- Metric 4 -->
+                    <div class="space-y-1.5">
+                        <div class="flex justify-between text-xs font-semibold text-slate-300">
+                            <span>Tempo de Resposta no WhatsApp</span>
+                            <span id="score-lbl-whatsapp" class="text-amber-400">9 / 10</span>
+                        </div>
+                        <input type="range" id="score-val-whatsapp" min="0" max="10" value="9" oninput="updateHealthScore()" class="w-full accent-amber-500 bg-slate-800 rounded-lg h-2 cursor-pointer">
+                    </div>
+                </div>
+
+                <!-- Simulation Results -->
+                <div class="p-4 rounded-2xl bg-slate-950/80 border border-slate-850 flex items-center justify-between gap-4">
+                    <div>
+                        <span class="block text-[10px] uppercase text-slate-400 font-bold">Health Score Calculado</span>
+                        <div class="flex items-baseline gap-1">
+                            <span id="final-score-val" class="text-3xl font-extrabold text-green-400">7.5</span>
+                            <span class="text-xs text-slate-500">/ 10</span>
+                        </div>
+                    </div>
+                    <div class="text-right">
+                        <span id="score-badge" class="inline-block px-3 py-1 rounded-full text-xs font-bold bg-green-500/10 text-green-400 border border-green-500/20">Saudável</span>
+                        <p id="score-verdict" class="text-[11px] text-slate-300 mt-1 max-w-[240px] leading-relaxed">Cliente engajado. Mantenha rotinas de WhatsApp e busque up-sell.</p>
+                    </div>
+                </div>
+
+                <!-- Recommendation box -->
+                <div id="score-action-box" class="p-3 rounded-xl bg-slate-950/40 border border-slate-850 text-xs text-slate-400 text-center">
+                    <strong>Próximo Passo Recomendado:</strong> Monitore as métricas no CRM mensalmente.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN JAVASCRIPT LOGIC -->
+    <script>
+        // Init Lucide Icons
+        lucide.createIcons();
+
+        // View State Management
+        let currentMode = 'manual'; // 'manual' or 'presentation'
+        let currentSlide = 0;
+
+        // Slide Content Data Object
+        const slidesData = [
+            {
+                title: "1. Introdução ao Sucesso do Cliente",
+                subtitle: "O Papel do CS na G30 Educação Automotiva",
+                icon: "book-open",
+                color: "amber",
+                content: `
+                    <div class="space-y-4">
+                        <p class="text-lg text-slate-300">O Sucesso do Cliente na G30 é uma filosofia contínua de crescimento para os nossos parceiros lojistas e donos de oficinas mecânicas do segmento automotivo.</p>
+                        <div class="p-5 bg-amber-500/10 border-l-4 border-amber-500 rounded-r-xl space-y-1">
+                            <h4 class="text-xs font-bold text-amber-400 uppercase tracking-wider">Missão do Time de CS G30:</h4>
+                            <p class="text-base text-slate-100 italic">"Cuidar proativamente da trilha dos clientes G30, sendo seu porta-voz e gerando a melhor experiência possível."</p>
+                        </div>
+                        <p class="text-sm text-slate-400">A nossa atuação ajuda a guiar o cliente em cada fase de evolução de faturamento e implantação de processos comerciais.</p>
+                    </div>
+                `
+            },
+            {
+                title: "1.2 Pilares do Sucesso do Cliente",
+                subtitle: "Garantindo a melhor jornada com regras bem alinhadas",
+                icon: "shield-check",
+                color: "amber",
+                content: `
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="space-y-3">
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-slate-400">Objetivos Específicos</h4>
+                            <ul class="space-y-2 text-sm text-slate-300">
+                                <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-amber-500 mt-1 flex-shrink-0"></i> Garantir que os clientes atinjam seus objetivos de forma clara.</li>
+                                <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-amber-500 mt-1 flex-shrink-0"></i> Manter contato proativo de suporte contínuo.</li>
+                                <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-amber-500 mt-1 flex-shrink-0"></i> Ser a voz e representante do cliente na equipe de produto.</li>
+                            </ul>
+                        </div>
+                        <div class="p-5 rounded-2xl bg-slate-950/60 border border-slate-800 space-y-3">
+                            <h4 class="text-xs font-bold uppercase text-red-400 flex items-center gap-1.5"><i data-lucide="alert-octagon" class="w-4 h-4"></i> Regras Não Negociáveis</h4>
+                            <ul class="space-y-2 text-xs text-slate-300">
+                                <li class="flex gap-1.5"><strong>1.</strong> Priorizamos o cliente acima de qualquer reunião interna.</li>
+                                <li class="flex gap-1.5"><strong>2.</strong> Registrar toda e qualquer alteração no CRM.</li>
+                                <li class="flex gap-1.5"><strong>3.</strong> Nunca deixar um cliente sem resposta de suporte.</li>
+                            </ul>
+                        </div>
+                    </div>
+                `
+            },
+            {
+                title: "1.3 Job Description: O papel do Navegador",
+                subtitle: "As atribuições essenciais da nossa linha de frente",
+                icon: "user-cog",
+                color: "amber",
+                content: `
+                    <div class="space-y-4">
+                        <p class="text-sm text-slate-300">Os Navegadores são os heróis do cliente na G30. Eles garantem a aplicação prática do método e orientam o crescimento operacional de cada parceiro.</p>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
+                            <div class="p-3 bg-slate-950/60 rounded-xl border border-slate-800">
+                                <strong class="text-amber-400 block mb-1">Onboarding</strong>
+                                Integração inicial e configuração de perfil.
+                            </div>
+                            <div class="p-3 bg-slate-950/60 rounded-xl border border-slate-800">
+                                <strong class="text-amber-400 block mb-1">Acompanhamento</strong>
+                                Ligações semanais para manter o ritmo de ações.
+                            </div>
+                            <div class="p-3 bg-slate-950/60 rounded-xl border border-slate-800">
+                                <strong class="text-amber-400 block mb-1">Vídeos Mensais</strong>
+                                Chamadas de vídeo para consolidação de métricas.
+                            </div>
+                            <div class="p-3 bg-slate-950/60 rounded-xl border border-slate-800">
+                                <strong class="text-amber-400 block mb-1">Prevenção</strong>
+                                Mitigação ativa de risco de cancelamento.
+                            </div>
+                        </div>
+                    </div>
+                `
+            },
+            {
+                title: "2.1 Onboarding do Programa G30",
+                subtitle: "A entrada triunfal dos novos acelerados",
+                icon: "rocket",
+                color: "amber",
+                content: `
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="space-y-3">
+                            <h4 class="text-xs font-bold uppercase text-slate-400 tracking-wider">Objetivo Geral do Onboarding</h4>
+                            <p class="text-sm text-slate-300">Introdução clara à plataforma, alinhamento de expectativas imediatas e estabelecimento de uma forte relação de confiança inicial.</p>
+                            <div class="bg-amber-500/10 p-3 rounded-xl border border-amber-500/20 text-xs text-amber-400">
+                                <strong>Dica Prática:</strong> Tenha em mãos a apresentação oficial do Canva antes de ligar para o novo parceiro de negócios.
+                            </div>
+                        </div>
+                        <div class="p-4 rounded-xl bg-slate-950/60 border border-slate-800">
+                            <h4 class="text-xs font-bold uppercase text-slate-400 tracking-wider mb-2">Checklist de Coleta de Dados</h4>
+                            <ul class="space-y-1.5 text-xs text-slate-300">
+                                <li class="flex items-center gap-1.5"><i data-lucide="check" class="w-3.5 h-3.5 text-amber-500"></i> Perfil da Loja / Oficina</li>
+                                <li class="flex items-center gap-1.5"><i data-lucide="check" class="w-3.5 h-3.5 text-amber-500"></i> Média de Estoque e Veículos</li>
+                                <li class="flex items-center gap-1.5"><i data-lucide="check" class="w-3.5 h-3.5 text-amber-500"></i> Fontes e Nível de Tráfego</li>
+                                <li class="flex items-center gap-1.5"><i data-lucide="check" class="w-3.5 h-3.5 text-amber-500"></i> Detalhes da Equipe de Vendas</li>
+                            </ul>
+                        </div>
+                    </div>
+                `
+            },
+            {
+                title: "2.2 Onboarding Lions Car Club",
+                subtitle: "A entrada no ecossistema premium de elite",
+                icon: "gem",
+                color: "purple",
+                content: `
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="space-y-3">
+                            <h4 class="text-xs font-bold uppercase text-slate-400 tracking-wider">Metas de Onboarding Lions</h4>
+                            <p class="text-sm text-slate-300">Identificação de dores avançadas e desafios operacionais específicos do lojista (funil de vendas avançado, liderança de equipes e comportamento).</p>
+                            <p class="text-xs text-slate-400">Apresentação focada na criação de um plano de ação personalizado e sob medida de curto prazo.</p>
+                        </div>
+                        <div class="p-4 rounded-xl bg-slate-950/60 border border-slate-800 space-y-3">
+                            <h4 class="text-xs font-bold uppercase text-slate-400 tracking-wider">Ferramentas Disponíveis</h4>
+                            <ul class="space-y-2 text-xs text-slate-300">
+                                <li class="flex items-center gap-2"><i data-lucide="calendar" class="w-4 h-4 text-purple-400"></i> Agendamento de sessões com especialistas</li>
+                                <li class="flex items-center gap-2"><i data-lucide="users" class="w-4 h-4 text-purple-400"></i> Inclusão em canais de networking</li>
+                                <li class="flex items-center gap-2"><i data-lucide="layout" class="w-4 h-4 text-purple-400"></i> Acesso completo às ferramentas premium</li>
+                            </ul>
+                        </div>
+                    </div>
+                `
+            },
+            {
+                title: "3.1 Metodologia G30: 12 Sessões",
+                subtitle: "Uma trilha passo a passo para estruturação operacional",
+                icon: "repeat",
+                color: "amber",
+                content: `
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                        <div class="p-4 rounded-xl bg-slate-950/60 border border-slate-800 space-y-2">
+                            <span class="w-8 h-8 rounded-lg bg-amber-500/10 text-amber-400 flex items-center justify-center font-bold text-xs">12</span>
+                            <h4 class="text-xs font-bold text-slate-200">Sessões de Consultoria</h4>
+                            <p class="text-[11px] text-slate-400 leading-relaxed">Roteiros pensados para planejar e acompanhar a aplicação prática do método na loja.</p>
+                        </div>
+                        <div class="p-4 rounded-xl bg-slate-950/60 border border-slate-800 space-y-2">
+                            <span class="w-8 h-8 rounded-lg bg-amber-500/10 text-amber-400 flex items-center justify-center font-bold text-xs"><i data-lucide="video" class="w-4 h-4"></i></span>
+                            <h4 class="text-xs font-bold text-slate-200">Videoaulas & Apoio</h4>
+                            <p class="text-[11px] text-slate-400 leading-relaxed">Direcionamento correto do uso de materiais educativos complementares e networking.</p>
+                        </div>
+                        <div class="p-4 rounded-xl bg-slate-950/60 border border-slate-800 space-y-2">
+                            <span class="w-8 h-8 rounded-lg bg-amber-500/10 text-amber-400 flex items-center justify-center font-bold text-xs"><i data-lucide="users" class="w-4 h-4"></i></span>
+                            <h4 class="text-xs font-bold text-slate-200">Masterclasses & Dúvidas</h4>
+                            <p class="text-[11px] text-slate-400 leading-relaxed">Plantões recorrentes focados em preparar os lojistas para aplicarem os conteúdos.</p>
+                        </div>
+                    </div>
+                `
+            },
+            {
+                title: "3.2 Metodologia Lions Car Club",
+                subtitle: "Aceleração sob medida com alto teor estratégico",
+                icon: "gem",
+                color: "purple",
+                content: `
+                    <div class="space-y-4">
+                        <p class="text-sm text-slate-300">O Lions Car Club foca no refinamento estratégico e em discussões táticas do segmento de alta performance.</p>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
+                            <div class="p-4 rounded-xl bg-slate-950/60 border border-slate-800 space-y-1">
+                                <strong class="text-purple-400 block">Sessões com Guga</strong>
+                                Organização de sessões de mentoria individuais presenciais ou em chamadas de vídeo de rotina.
+                            </div>
+                            <div class="p-4 rounded-xl bg-slate-950/60 border border-slate-800 space-y-1">
+                                <strong class="text-purple-400 block">Mesas Redondas</strong>
+                                Encontros focados em conectar líderes do setor e motivar discussões de evolução em comum.
+                            </div>
+                            <div class="p-4 rounded-xl bg-slate-950/60 border border-slate-800 space-y-1">
+                                <strong class="text-purple-400 block">Ferramentas</strong>
+                                Estratégias claras de funis de vendas avançados, automação e perfis de análise comportamental.
+                            </div>
+                        </div>
+                    </div>
+                `
+            },
+            {
+                title: "4. Monitoramento & KPIs de Sucesso",
+                subtitle: "Acompanhando os resultados reais com precisão cirúrgica",
+                icon: "line-chart",
+                color: "amber",
+                content: `
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="space-y-3 text-xs text-slate-300">
+                            <h4 class="text-xs font-bold uppercase text-slate-400 tracking-wider">Métricas de Sucesso Chave (KPIs)</h4>
+                            <div class="space-y-2">
+                                <div class="flex items-center gap-2 bg-slate-950/50 p-2.5 rounded-lg border border-slate-850">
+                                    <i data-lucide="trending-up" class="w-4 h-4 text-amber-500"></i>
+                                    <span><strong>Aumento de Vendas:</strong> Evolução real no faturamento bruto do lojista assistido.</span>
+                                </div>
+                                <div class="flex items-center gap-2 bg-slate-950/50 p-2.5 rounded-lg border border-slate-850">
+                                    <i data-lucide="check-circle" class="w-4 h-4 text-amber-500"></i>
+                                    <span><strong>Taxa de Conversão:</strong> Melhora no fechamento de orçamentos diários da loja.</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="p-5 bg-slate-950/60 border border-slate-800 rounded-xl space-y-3">
+                            <h4 class="text-xs font-bold uppercase text-slate-300">Rotinas de CS Navegador</h4>
+                            <p class="text-xs text-slate-300 leading-relaxed">Nossos navegadores compilam os dados em relatórios de sessão detalhados de faturamento quinzenais, registrando o histórico de progresso de cada cliente.</p>
+                        </div>
+                    </div>
+                `
+            },
+            {
+                title: "5. Prevenção de Churn & Up-sell",
+                subtitle: "Defendendo a base de clientes e escalando a receita",
+                icon: "shield-alert",
+                color: "amber",
+                content: `
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="p-5 rounded-xl bg-slate-950/60 border border-slate-800 space-y-3">
+                            <h4 class="text-xs font-bold uppercase text-red-400 flex items-center gap-1.5"><i data-lucide="alert-triangle" class="w-4 h-4"></i> Prevenção ao Churn</h4>
+                            <p class="text-xs text-slate-300">Monitore de perto o desinteresse (falta em sessões de rotina, respostas demoradas). Faça chamadas de realinhamento estratégico urgentes e redefina os próximos passos operacionais.</p>
+                        </div>
+                        <div class="p-5 rounded-xl bg-slate-950/60 border border-slate-800 space-y-3">
+                            <h4 class="text-xs font-bold uppercase text-amber-400 flex items-center gap-1.5"><i data-lucide="trending-up" class="w-4 h-4"></i> Up-sell para o Lions Club</h4>
+                            <p class="text-xs text-slate-300">Mapeie as contas do Programa G30 que alcançaram altos resultados, possuem times maduros e necessitam de processos de automações mais robustas. Apresente o Lions Car Club na revisão de fim de ciclo.</p>
+                        </div>
+                    </div>
+                `
+            }
+        ];
+
+        // Mode Switching
+        function switchMode(mode) {
+            currentMode = mode;
+            const btnManual = document.getElementById('btn-manual');
+            const btnPres = document.getElementById('btn-presentation');
+            const sectionManual = document.getElementById('section-manual');
+            const sectionPres = document.getElementById('section-presentation');
+
+            if (mode === 'manual') {
+                btnManual.className = "px-4 py-2 text-sm font-semibold rounded-xl flex items-center gap-2 transition bg-amber-500 text-slate-950 shadow-lg shadow-amber-500/15";
+                btnPres.className = "px-4 py-2 text-sm font-semibold rounded-xl flex items-center gap-2 transition bg-slate-800 text-slate-300 hover:bg-slate-700";
+                sectionManual.classList.remove('hidden');
+                sectionManual.classList.add('block');
+                sectionPres.classList.add('hidden');
+                sectionPres.classList.remove('block');
+            } else {
+                btnPres.className = "px-4 py-2 text-sm font-semibold rounded-xl flex items-center gap-2 transition bg-amber-500 text-slate-950 shadow-lg shadow-amber-500/15";
+                btnManual.className = "px-4 py-2 text-sm font-semibold rounded-xl flex items-center gap-2 transition bg-slate-800 text-slate-300 hover:bg-slate-700";
+                sectionPres.classList.remove('hidden');
+                sectionPres.classList.add('block');
+                sectionManual.classList.add('hidden');
+                sectionManual.classList.remove('block');
+                // Init presentation rendering
+                renderSlide();
+            }
+        }
+
+        // Onboarding tabs
+        function switchOnboardTab(tab) {
+            const btnG30 = document.getElementById('tab-btn-g30');
+            const btnLions = document.getElementById('tab-btn-lions');
+            const tabG30 = document.getElementById('tab-onboard-g30');
+            const tabLions = document.getElementById('tab-onboard-lions');
+
+            if (tab === 'g30') {
+                btnG30.className = "flex-1 py-2 text-center text-sm font-semibold rounded-lg bg-amber-500 text-slate-950 transition";
+                btnLions.className = "flex-1 py-2 text-center text-sm font-semibold rounded-lg text-slate-400 hover:text-slate-200 transition";
+                tabG30.classList.remove('hidden');
+                tabLions.classList.add('hidden');
+            } else {
+                btnLions.className = "flex-1 py-2 text-center text-sm font-semibold rounded-lg bg-amber-500 text-slate-950 transition";
+                btnG30.className = "flex-1 py-2 text-center text-sm font-semibold rounded-lg text-slate-400 hover:text-slate-200 transition";
+                tabLions.classList.remove('hidden');
+                tabG30.classList.add('hidden');
+            }
+            lucide.createIcons();
+        }
+
+        // Search Playbook content
+        function searchPlaybook() {
+            const query = document.getElementById('manual-search').value.toLowerCase();
+            const cards = document.querySelectorAll('.navigator-card');
+            const sections = document.querySelectorAll('#section-manual section');
+
+            // Search inside Navigator Roles Card
+            cards.forEach(card => {
+                const text = card.textContent.toLowerCase();
+                if (text.includes(query)) {
+                    card.classList.remove('opacity-30');
+                } else {
+                    card.classList.add('opacity-30');
+                }
+            });
+
+            // Focus scroll or fade sections if they don't match
+            sections.forEach(section => {
+                const text = section.textContent.toLowerCase();
+                if (text.includes(query) || query === '') {
+                    section.style.opacity = '1';
+                } else {
+                    section.style.opacity = '0.35';
+                }
+            });
+        }
+
+        // Presentation Logic
+        function renderSlide() {
+            const currentData = slidesData[currentSlide];
+            const displayLabel = document.getElementById('slide-number-display');
+            const container = document.getElementById('slide-content-wrapper');
+
+            displayLabel.innerText = `Slide ${currentSlide + 1} de ${slidesData.length}`;
+
+            // Update slide index buttons styles
+            const indexBtns = document.querySelectorAll('.slide-index-btn');
+            indexBtns.forEach((btn, index) => {
+                if (index === currentSlide) {
+                    btn.className = "slide-index-btn px-3 py-1.5 text-xs rounded-lg bg-amber-500 text-slate-950 font-bold transition";
+                } else {
+                    btn.className = "slide-index-btn px-3 py-1.5 text-xs rounded-lg bg-slate-800 hover:bg-slate-750 text-slate-300 font-semibold transition";
+                }
+            });
+
+            // Slide content transition fade-out/in
+            container.style.opacity = '0';
+            setTimeout(() => {
+                let badgeColorClass = "bg-amber-500/10 text-amber-400 border-amber-500/20";
+                if (currentData.color === 'purple') {
+                    badgeColorClass = "bg-purple-500/10 text-purple-400 border-purple-500/20";
+                }
+
+                container.innerHTML = `
+                    <div class="flex items-center gap-3">
+                        <div class="p-2.5 rounded-xl bg-slate-950 border border-slate-850 text-amber-500">
+                            <i data-lucide="${currentData.icon}" class="w-8 h-8"></i>
+                        </div>
+                        <div>
+                            <span class="inline-block text-[10px] uppercase font-bold px-2 py-0.5 rounded border ${badgeColorClass}">CAPÍTULO DE APRESENTAÇÃO</span>
+                            <h2 class="text-2xl md:text-3.5xl font-extrabold tracking-tight text-white mt-1">${currentData.title}</h2>
+                        </div>
+                    </div>
+                    <p class="text-sm md:text-base text-amber-400 font-medium tracking-wide border-l-2 border-amber-500/30 pl-3">${currentData.subtitle}</p>
+                    <div class="mt-4 text-slate-300 leading-relaxed min-h-[180px]">
+                        ${currentData.content}
+                    </div>
+                `;
+                lucide.createIcons();
+                container.style.opacity = '1';
+            }, 150);
+        }
+
+        function prevSlide() {
+            if (currentSlide > 0) {
+                currentSlide--;
+                renderSlide();
+            }
+        }
+
+        function nextSlide() {
+            if (currentSlide < slidesData.length - 1) {
+                currentSlide++;
+                renderSlide();
+            }
+        }
+
+        function goToSlide(index) {
+            currentSlide = index;
+            renderSlide();
+        }
+
+        // Full Screen Toggle for Presentations
+        function toggleFullScreen() {
+            const element = document.getElementById('presentation-container');
+            if (!document.fullscreenElement) {
+                element.requestFullscreen().catch(err => {
+                    console.log(`Erro ao entrar em tela cheia: ${err.message}`);
+                });
+            } else {
+                document.exitFullscreen();
+            }
+        }
+
+        // Keyboard Navigation Listener
+        document.addEventListener('keydown', function(event) {
+            if (currentMode === 'presentation') {
+                if (event.key === 'ArrowRight') {
+                    nextSlide();
+                } else if (event.key === 'ArrowLeft') {
+                    prevSlide();
+                }
+            }
+        });
+
+        // Health Score Modal and Calculations
+        function openModal(id) {
+            document.getElementById(id).classList.remove('hidden');
+        }
+
+        function closeModal(id) {
+            document.getElementById(id).classList.add('hidden');
+        }
+
+        function updateHealthScore() {
+            const sessions = parseFloat(document.getElementById('score-val-sessions').value);
+            const ead = parseFloat(document.getElementById('score-val-ead').value);
+            const method = parseFloat(document.getElementById('score-val-method').value);
+            const whatsapp = parseFloat(document.getElementById('score-val-whatsapp').value);
+
+            // Update range UI Labels
+            document.getElementById('score-lbl-sessions').innerText = `${sessions} / 10`;
+            document.getElementById('score-lbl-ead').innerText = `${ead} / 10`;
+            document.getElementById('score-lbl-method').innerText = `${method} / 10`;
+            document.getElementById('score-lbl-whatsapp').innerText = `${whatsapp} / 10`;
+
+            // Weighted average formula
+            const totalScore = ((sessions * 0.35) + (ead * 0.15) + (method * 0.35) + (whatsapp * 0.15)).toFixed(1);
+            const displayScore = document.getElementById('final-score-val');
+            const badge = document.getElementById('score-badge');
+            const verdict = document.getElementById('score-verdict');
+            const actionBox = document.getElementById('score-action-box');
+
+            displayScore.innerText = totalScore;
+
+            if (totalScore >= 8.0) {
+                displayScore.className = "text-3xl font-extrabold text-green-400";
+                badge.className = "inline-block px-3 py-1 rounded-full text-xs font-bold bg-green-500/10 text-green-400 border border-green-500/20";
+                badge.innerText = "Excelente";
+                verdict.innerText = "Cliente engajado na trilha. Mapeie para possibilidade de Up-sell imediato.";
+                actionBox.innerHTML = `<strong>Ação Recomendada:</strong> Apresente o Lions Car Club na próxima reunião de metas.`;
+            } else if (totalScore >= 5.5) {
+                displayScore.className = "text-3xl font-extrabold text-amber-400";
+                badge.className = "inline-block px-3 py-1 rounded-full text-xs font-bold bg-amber-500/10 text-amber-400 border border-amber-500/20";
+                badge.innerText = "Monitorar";
+                verdict.innerText = "Falta de foco ou atraso em entregas de rotina detectada. Relembre das sessões de apoio.";
+                actionBox.innerHTML = `<strong>Ação Recomendada:</strong> Envie mensagem de apoio proativo e acompanhe as ligações semanais.`;
+            } else {
+                displayScore.className = "text-3xl font-extrabold text-red-500";
+                badge.className = "inline-block px-3 py-1 rounded-full text-xs font-bold bg-red-500/10 text-red-400 border border-red-500/20";
+                badge.innerText = "Risco de Churn";
+                verdict.innerText = "Altamente desengajado! Risco iminente de cancelamento do programa.";
+                actionBox.innerHTML = `<strong>Ação Corretiva Urgente:</strong> Agende uma reunião de realinhamento com suporte estratégico estendido.`;
+            }
+        }
+
+        // Track and highlight Sidebar links active state on scroll
+        const sidebarLinks = document.querySelectorAll('.sidebar-link');
+        const contentSections = document.querySelectorAll('#section-manual section');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            contentSections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                if (pageYOffset >= sectionTop - 120) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            sidebarLinks.forEach(link => {
+                link.classList.remove('bg-slate-800', 'text-amber-400');
+                link.classList.add('text-slate-300');
+                if (link.getAttribute('href').substring(1) === current) {
+                    link.classList.add('bg-slate-800', 'text-amber-400');
+                    link.classList.remove('text-slate-300');
+                }
+            });
+        });
+
+        // Initialize Simulator
+        updateHealthScore();
+    </script>
+</body>
+</html>
